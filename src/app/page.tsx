@@ -56,7 +56,7 @@ export default function DashboardPage() {
             />
           )}
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
-          <div className="relative p-8 md:p-12 text-white">
+          <div className="relative p-8 md:p-12 text-white flex flex-col items-start">
             <h1 className="text-4xl md:text-5xl font-bold font-headline mb-4 text-shadow">
               Welcome to CodeSage
             </h1>
@@ -89,7 +89,7 @@ export default function DashboardPage() {
                 </div>
               </CardHeader>
               <CardContent className="flex-grow">
-                <CardDescription>{feature.description}</CardDescription>
+                <p className="text-muted-foreground">{feature.description}</p>
               </CardContent>
               <CardFooter>
                 <Button asChild variant="ghost" className="w-full justify-start text-primary hover:text-primary">

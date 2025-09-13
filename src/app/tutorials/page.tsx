@@ -45,7 +45,7 @@ export default function TutorialsListPage() {
                       {tutorial.language}
                     </Badge>
                   </div>
-                  <CardDescription>{tutorial.description}</CardDescription>
+                  <p className="text-sm text-muted-foreground">{tutorial.description}</p>
                 </CardHeader>
                 <div className="p-6 pt-0 flex items-center justify-end text-sm font-semibold text-primary">
                   Start Learning

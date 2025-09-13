@@ -178,7 +178,7 @@ export function CodeAnalyzer() {
                 <Sparkles className="h-12 w-12 text-primary" />
               </div>
               <h3 className="mt-6 text-lg font-semibold">Ready for Analysis</h3>
-              <p className="mt-2 text-sm text-muted-foreground">
+              <p className="mt-2 text-sm text-muted-foreground max-w-xs mx-auto">
                 Enter your code and select a language, then click "Analyze
                 Code" to see the magic happen.
               </p>

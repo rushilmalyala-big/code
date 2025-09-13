@@ -39,13 +39,15 @@ export function TutorialView({ tutorial }: TutorialViewProps) {
   return (
     <div className="flex flex-col h-full p-4 md:p-8">
       <header className="mb-6">
-        <Link
-          href="/tutorials"
-          className="text-sm text-muted-foreground hover:text-foreground inline-flex items-center mb-4"
-        >
-          <ArrowLeft className="w-4 h-4 mr-2" />
-          Back to Tutorials
-        </Link>
+        <Button asChild variant="ghost" className="mb-4 pl-0">
+          <Link
+            href="/tutorials"
+            className="text-sm text-muted-foreground hover:text-foreground inline-flex items-center"
+          >
+            <ArrowLeft className="w-4 h-4 mr-2" />
+            Back to Tutorials
+          </Link>
+        </Button>
         <h1 className="text-3xl font-bold font-headline">{tutorial.title}</h1>
         <div className="flex items-center gap-4 mt-4">
           <Progress value={progress} className="w-full" />
@@ -70,9 +72,9 @@ export function TutorialView({ tutorial }: TutorialViewProps) {
         <Card>
           <CardHeader>
             <CardTitle className="font-headline">Code Example</CardTitle>
-            <CardDescription>
+            <p className="text-sm text-muted-foreground">
               Try running this code in your browser's console!
-            </CardDescription>
+            </p>
           </CardHeader>
           <CardContent>
             <pre className="font-code text-sm bg-muted/50 p-4 rounded-md overflow-x-auto">
