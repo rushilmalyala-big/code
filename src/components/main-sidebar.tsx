@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -50,8 +51,7 @@ export function MainSidebar() {
           {menuItems.map((item) => (
             <SidebarMenuItem key={item.href}>
               <SidebarMenuButton
-                as={Link}
-                href={item.href}
+                asChild
                 isActive={
                   item.href === "/"
                     ? pathname === "/"
@@ -59,8 +59,10 @@ export function MainSidebar() {
                 }
                 tooltip={item.label}
               >
-                <item.icon />
-                <span>{item.label}</span>
+                <Link href={item.href}>
+                  <item.icon />
+                  <span>{item.label}</span>
+                </Link>
               </SidebarMenuButton>
             </SidebarMenuItem>
           ))}
