@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "dashboard-analyzer",
+      "description": "Abstract representation of code analysis.",
+      "imageUrl": "https://picsum.photos/seed/analyzer/600/400",
+      "imageHint": "code analysis"
+    },
+    {
+      "id": "dashboard-exercises",
+      "description": "Person coding on a laptop.",
+      "imageUrl": "https://picsum.photos/seed/exercises/600/400",
+      "imageHint": "coding laptop"
+    },
+    {
+      "id": "dashboard-tutorials",
+      "description": "An open book representing learning.",
+      "imageUrl": "https://picsum.photos/seed/tutorials/600/400",
+      "imageHint": "open book"
+    }
+  ]
 }

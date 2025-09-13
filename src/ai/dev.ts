@@ -1,1 +1,5 @@
-// Flows will be imported for their side effects in this file.
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/debug-code-with-suggestions.ts';
+import '@/ai/flows/generate-coding-exercises.ts';
