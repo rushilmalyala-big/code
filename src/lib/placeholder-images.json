@@ -3,20 +3,26 @@
     {
       "id": "dashboard-analyzer",
       "description": "Abstract representation of code analysis.",
-      "imageUrl": "https://picsum.photos/seed/analyzer/600/400",
-      "imageHint": "code analysis"
+      "imageUrl": "https://picsum.photos/seed/code-glow/600/400",
+      "imageHint": "abstract code"
     },
     {
       "id": "dashboard-exercises",
-      "description": "Person coding on a laptop.",
-      "imageUrl": "https://picsum.photos/seed/exercises/600/400",
-      "imageHint": "coding laptop"
+      "description": "Person coding on a laptop in a focused environment.",
+      "imageUrl": "https://picsum.photos/seed/dev-desk/600/400",
+      "imageHint": "developer setup"
     },
     {
       "id": "dashboard-tutorials",
-      "description": "An open book representing learning.",
-      "imageUrl": "https://picsum.photos/seed/tutorials/600/400",
-      "imageHint": "open book"
+      "description": "An open book with glowing pages, representing learning and knowledge.",
+      "imageUrl": "https://picsum.photos/seed/magic-book/600/400",
+      "imageHint": "glowing book"
+    },
+    {
+      "id": "dashboard-hero",
+      "description": "A futuristic city skyline at night, representing technology and progress.",
+      "imageUrl": "https://picsum.photos/seed/hero-image/1200/400",
+      "imageHint": "futuristic skyline"
     }
   ]
 }

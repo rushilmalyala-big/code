@@ -9,7 +9,7 @@ import {
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Code, Sparkles, Book } from "lucide-react";
+import { ArrowRight, Code, Sparkles, Book, Rocket } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export default function DashboardPage() {
@@ -40,49 +40,61 @@ export default function DashboardPage() {
     },
   ];
 
+  const gettingStartedImage = PlaceHolderImages.find(p => p.id === "dashboard-hero");
+
   return (
     <div className="flex flex-col h-full">
-      <header className="p-8">
-        <h1 className="text-4xl font-bold font-headline">Welcome to CodeSage</h1>
-        <p className="text-muted-foreground mt-2 text-lg">
-          Your personal AI-powered coding assistant. Start your learning journey
-          today!
-        </p>
-      </header>
-      <main className="flex-1 p-8 pt-0">
+      <main className="flex-1 p-8">
+        <div className="relative rounded-xl overflow-hidden mb-12">
+          {gettingStartedImage && (
+            <Image
+              src={gettingStartedImage.imageUrl}
+              alt={gettingStartedImage.description}
+              fill
+              className="object-cover"
+              data-ai-hint={gettingStartedImage.imageHint}
+            />
+          )}
+          <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
+          <div className="relative p-8 md:p-12 text-white">
+            <h1 className="text-4xl md:text-5xl font-bold font-headline mb-4 text-shadow">
+              Welcome to CodeSage
+            </h1>
+            <p className="text-lg md:text-xl max-w-2xl text-shadow">
+              Your personal AI-powered coding assistant. Sharpen your skills,
+              debug with ease, and learn at your own pace.
+            </p>
+            <Button asChild className="mt-6 text-lg px-8 py-6 bg-accent hover:bg-accent/90 text-accent-foreground">
+              <Link href="/tutorials">
+                Start Learning <Rocket className="ml-2" />
+              </Link>
+            </Button>
+          </div>
+        </div>
+
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {features.map((feature) => (
             <Card
               key={feature.title}
-              className="flex flex-col overflow-hidden hover:shadow-lg transition-shadow duration-300"
+              className="flex flex-col overflow-hidden hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 bg-card/80 backdrop-blur-sm"
             >
-              <CardHeader className="pb-4">
+              <CardHeader>
                 <div className="flex items-center gap-4">
                   <div className="p-3 rounded-md bg-primary/10 text-primary">
                     <feature.icon className="w-6 h-6" />
                   </div>
-                  <CardTitle className="font-headline">{feature.title}</CardTitle>
+                  <CardTitle className="font-headline text-xl">
+                    {feature.title}
+                  </CardTitle>
                 </div>
               </CardHeader>
               <CardContent className="flex-grow">
-                {feature.image && (
-                  <div className="relative w-full h-40 mb-4 rounded-md overflow-hidden">
-                    <Image
-                      src={feature.image.imageUrl}
-                      alt={feature.description}
-                      fill
-                      className="object-cover"
-                      data-ai-hint={feature.image.imageHint}
-                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                    />
-                  </div>
-                )}
                 <CardDescription>{feature.description}</CardDescription>
               </CardContent>
               <CardFooter>
-                <Button asChild className="w-full">
+                <Button asChild variant="ghost" className="w-full justify-start text-primary hover:text-primary">
                   <Link href={feature.link}>
-                    Get Started <ArrowRight className="ml-2 h-4 w-4" />
+                    Get Started <ArrowRight className="ml-auto h-4 w-4" />
                   </Link>
                 </Button>
               </CardFooter>
