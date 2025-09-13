@@ -1,7 +1,6 @@
 import {
   Card,
   CardContent,
-  CardDescription,
   CardFooter,
   CardHeader,
   CardTitle,
@@ -20,7 +19,6 @@ export default function DashboardPage() {
         "Get instant feedback on your code. Find errors, style issues, and get debugging suggestions.",
       link: "/analyzer",
       icon: Code,
-      image: PlaceHolderImages.find((p) => p.id === "dashboard-analyzer"),
     },
     {
       title: "AI-Powered Exercises",
@@ -28,7 +26,6 @@ export default function DashboardPage() {
         "Generate infinite coding exercises for any topic and difficulty level.",
       link: "/exercises",
       icon: Sparkles,
-      image: PlaceHolderImages.find((p) => p.id === "dashboard-exercises"),
     },
     {
       title: "Interactive Tutorials",
@@ -36,7 +33,6 @@ export default function DashboardPage() {
         "Learn new concepts with step-by-step guides and hands-on examples.",
       link: "/tutorials",
       icon: Book,
-      image: PlaceHolderImages.find((p) => p.id === "dashboard-tutorials"),
     },
   ];
 
@@ -45,7 +41,7 @@ export default function DashboardPage() {
   return (
     <div className="flex flex-col h-full">
       <main className="flex-1 p-8">
-        <div className="relative rounded-xl overflow-hidden mb-12">
+        <div className="relative rounded-xl overflow-hidden mb-12 h-80">
           {gettingStartedImage && (
             <Image
               src={gettingStartedImage.imageUrl}
@@ -56,7 +52,7 @@ export default function DashboardPage() {
             />
           )}
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
-          <div className="relative p-8 md:p-12 text-white flex flex-col items-start">
+          <div className="relative p-8 md:p-12 text-white flex flex-col items-start h-full justify-end">
             <h1 className="text-4xl md:text-5xl font-bold font-sans mb-4 text-shadow">
               Welcome to CodeSage
             </h1>
