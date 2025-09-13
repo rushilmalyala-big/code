@@ -57,14 +57,14 @@ export default function DashboardPage() {
           )}
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
           <div className="relative p-8 md:p-12 text-white flex flex-col items-start">
-            <h1 className="text-4xl md:text-5xl font-bold font-headline mb-4 text-shadow">
+            <h1 className="text-4xl md:text-5xl font-bold font-sans mb-4 text-shadow">
               Welcome to CodeSage
             </h1>
             <p className="text-lg md:text-xl max-w-2xl text-shadow">
               Your personal AI-powered coding assistant. Sharpen your skills,
               debug with ease, and learn at your own pace.
             </p>
-            <Button asChild className="mt-6 text-lg px-8 py-6 bg-accent hover:bg-accent/90 text-accent-foreground">
+            <Button asChild size="lg" className="mt-6 bg-accent hover:bg-accent/90 text-accent-foreground">
               <Link href="/tutorials">
                 Start Learning <Rocket className="ml-2" />
               </Link>
@@ -83,7 +83,7 @@ export default function DashboardPage() {
                   <div className="p-3 rounded-md bg-primary/10 text-primary">
                     <feature.icon className="w-6 h-6" />
                   </div>
-                  <CardTitle className="font-headline text-xl">
+                  <CardTitle className="font-sans text-xl">
                     {feature.title}
                   </CardTitle>
                 </div>

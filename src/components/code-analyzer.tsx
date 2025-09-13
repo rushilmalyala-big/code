@@ -138,7 +138,7 @@ export function CodeAnalyzer() {
         </CardContent>
       </Card>
 
-      <div className="space-y-8">
+      <div className="space-y-8 sticky top-8">
         {isPending && (
           <Card className="flex flex-col items-center justify-center min-h-[400px]">
             <Loader2 className="h-16 w-16 animate-spin text-primary" />
@@ -157,7 +157,7 @@ export function CodeAnalyzer() {
                 <Sparkles className="h-4 w-4" />
                 <AlertTitle>Debugging Suggestions</AlertTitle>
                 <AlertDescription>
-                  <pre className="font-code text-sm whitespace-pre-wrap p-2 bg-muted/50 rounded-sm">
+                  <pre className="font-mono text-sm whitespace-pre-wrap p-2 bg-muted/50 rounded-sm">
                     {result.suggestions}
                   </pre>
                 </AlertDescription>
@@ -173,14 +173,14 @@ export function CodeAnalyzer() {
           </Card>
         ) : (
           !isPending && (
-            <Card className="flex flex-col items-center justify-center text-center p-8 min-h-[400px]">
+            <Card className="flex flex-col items-center justify-center text-center p-8 min-h-[400px] bg-card/50 border-dashed">
               <div className="p-4 bg-primary/10 rounded-full">
                 <Sparkles className="h-12 w-12 text-primary" />
               </div>
-              <h3 className="mt-6 text-lg font-semibold">Ready for Analysis</h3>
-              <p className="mt-2 text-sm text-muted-foreground max-w-xs mx-auto">
-                Enter your code and select a language, then click "Analyze
-                Code" to see the magic happen.
+              <h3 className="mt-6 text-xl font-semibold">Ready for Analysis</h3>
+              <p className="mt-2 text-muted-foreground max-w-xs mx-auto">
+                Enter your code and select a language, then click &quot;Analyze
+                Code&quot; to see the magic happen.
               </p>
             </Card>
           )

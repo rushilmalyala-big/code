@@ -62,7 +62,7 @@ console.log("Total cost: $" + total);`,
       {
         title: "Common Data Types: Booleans",
         content:
-          "Booleans represent logical values: `true` or `false`. They are the foundation of decision-making in your code.",
+          "Booleans represent logical values: \`true\` or \`false\`. They are the foundation of decision-making in your code.",
         code: `const isLearning = true;
 const isFinished = false;
 
@@ -72,4 +72,82 @@ if (isLearning) {
       },
     ],
   },
+  {
+    slug: "python-data-science-intro",
+    title: "Python for Data Science: NumPy & Pandas",
+    description: "Explore the fundamental libraries for data science in Python: NumPy for numerical data and Pandas for data manipulation.",
+    language: "python",
+    steps: [
+      {
+        title: "Introduction to NumPy Arrays",
+        content: "NumPy is the cornerstone of numerical computing in Python. It provides a powerful N-dimensional array object. Let's create a simple array.",
+        code: `import numpy as np
+
+# Create a 1D array from a list
+a = np.array([1, 2, 3, 4, 5])
+print(f"My first NumPy array: {a}")
+
+# Perform a vectorized operation
+b = a * 2
+print(f"Array multiplied by 2: {b}")`
+      },
+      {
+        title: "NumPy Array Operations",
+        content: "NumPy allows for efficient, vectorized operations. This means you can apply an operation to an entire array at once, which is much faster than using a loop.",
+        code: `import numpy as np
+
+data = np.array([10, 20, 30, 40, 50])
+
+# Get the mean
+mean_val = np.mean(data)
+print(f"Mean of the data: {mean_val}")
+
+# Get the standard deviation
+std_val = np.std(data)
+print(f"Standard deviation: {std_val}")`
+      },
+      {
+        title: "Introducing Pandas Series",
+        content: "Pandas is built on top of NumPy and is perfect for data analysis. The primary data structure is the DataFrame, but let's start with a Series, which is like a single column of a DataFrame.",
+        code: `import pandas as pd
+
+# Create a Series from a list
+s = pd.Series([99, 85, 92, 78], index=['Math', 'Science', 'History', 'English'])
+print("Student Scores:")
+print(s)`
+      },
+      {
+        title: "Creating a Pandas DataFrame",
+        content: "A DataFrame is a 2D labeled data structure with columns of potentially different types, like a spreadsheet or SQL table. It's the most commonly used Pandas object.",
+        code: `import pandas as pd
+
+data = {'Name': ['Alice', 'Bob', 'Charlie'],
+        'Age': [25, 30, 28],
+        'City': ['New York', 'Paris', 'London']}
+
+df = pd.DataFrame(data)
+print("Employee Data:")
+print(df)`
+      },
+      {
+        title: "Basic DataFrame Operations",
+        content: "You can easily select columns, filter rows, and get descriptive statistics from a DataFrame.",
+        code: `import pandas as pd
+
+data = {'Name': ['Alice', 'Bob', 'Charlie'],
+        'Age': [25, 30, 28],
+        'City': ['New York', 'Paris', 'London']}
+df = pd.DataFrame(data)
+
+# Select a single column
+ages = df['Age']
+print("Ages:")
+print(ages)
+
+# Filter rows based on a condition
+print("\\nPeople older than 27:")
+print(df[df['Age'] > 27])`
+      }
+    ]
+  }
 ];
